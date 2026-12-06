@@ -1,31 +1,24 @@
-#
+# DMR_Hosts.txt
+# Written for Pi-Star Digital Voice Node by Andy Taylor (MW0MWZ)
+# Origional idea from Adrian Craig (M0GLJ)
+# Adapted for DMRID.ORG by YC5NCB
+# Updated 26 June 2025
+# The format of this file is the name of the reflector followed by its
+# IP address / Hotname / Password. NO SPACES!!
+# Downloaded from http://www.pistar.uk/downloads/DMR_Hosts.txt
 ######################################################################################################
-#
-#				DMRGateway / Internal Hosts Below
-#
+# BrandMeister Hosts Below
 ######################################################################################################
-# Name              DMR-ID    IP/Hostname                        Password  Port #
+# Country DMR-ID IP/Hostname Password Port #
 ######################################################################################################
-BM_4501_South_Korea		4501	4501.master.brandmeister.network	passw0rd	62031
-BM_4602_China			4602	4602.master.brandmeister.network	passw0rd	62031
-BM_5021_Malaysia		5021	5021.master.brandmeister.network	passw0rd	62031
-BM_5051_Australia		5051	5051.master.brandmeister.network	passw0rd	62031
-BM_5151_Philippines		5151	5151.master.brandmeister.network	passw0rd	62031
-BRIDI                   0000    bridi.my.id                         passw0rd    62031
-DMR+_K2PI               0000    dmrid.org  	                        passw0rd    62030
-DMR+_K2PI-1             0000    k2pi.org  	                        passw0rd    62030
+BM_5021_Malaysia 5021 5021.master.brandmeister.network passw0rd 62031
+BM_5051_Australia 5051 5051.master.brandmeister.network passw0rd 62031
 ######################################################################################################
-#	Custom DMR_Hosts.txt
-#
-#	Written for Pi-Star Digital Voice Node by Andy Taylor (MW0MWZ)
-#
-#	The format of this file is the name of the reflector followed by its
-#	IP address / Hotname / Password. TAB delimited only NO SPACES!!
-#
-#	Please ensure BrandMeister Masters are prefixed with BM_
-#	Please ensure Phoenix / DMR+ Masters are prefixed with DMR+_
-#
-#	Passwords / Ports ARE important too!
-#
-##############################################################################################
-
+# HBLink Indonesia ID Hosts Below
+######################################################################################################
+# Name DMR-ID IP/Hostname Password Port #
+######################################################################################################
+HB_K2PI_NASIONAL 0000 dmrid.org passw0rd 62031
+HB_K2PI_SIDGAB 0000 k2pi.org passw0rd 62030
+HB_BRIDI 0000 bridi.my.id passw0rd 62031
+######################################################################################################
