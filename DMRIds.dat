@@ -1,8 +1,14 @@
-RADIO_ID,CALLSIGN,FIRST_NAME,LAST_NAME,CITY,STATE,COUNTRY,REMARKS
 1022989,BD00TS3,TS3,Sahabat Nusantara,TeamSpeak,,Indonesia,BRIDI
+1022986,BD00TS4,TS3,RENCONG,TeamSpeak,,Indonesia,BRIDI
+1022985,BD00TS5,TS3,ORARI LOKAL DELI SERDANG,TeamSpeak,,Indonesia,BRIDI
+1022984,BD00TS6,TS3,GW BRIDI,TeamSpeak,,Indonesia,BRIDI
+1022983,BD00TS7,TS3,RAPI LANGKAT,TeamSpeak,,Indonesia,BRIDI
+1022982,BD00TS8,TS3,RAPI NASIONAL,TeamSpeak,,Indonesia,BRIDI
 1110123,BD11ANT,JULI,RIANTO,Peureulak Barat,,Indonesia,BRIDI
+1110213,BD11CLO,Safrizal,,Banda Aceh,,Indonesia,BRIDI
 1110204,BD11JCK,Saiful,ahmadi,Aceh Selatan,,Indonesia,BRIDI
 1110994,BD11NIX,Avis,,Banda Aceh,,Indonesia,BRIDI
+1110268,BD11PME,T,MUNADI,"Aceh Timur, Aceh",,Indonesia,BRIDI
 1110174,BD11TGI,ANDI,SAMSU RIDHA,Banda Aceh,,Indonesia,BRIDI
 1110992,BD11THF,AHMAD,RUDI HIDAYAT,"Peunaron, Aceh Timur",,Indonesia,BRIDI
 1110086,BD11WGS,AJI,"MASRIAN, SE","Peureulak Barat, Aceh Timur",,Indonesia,BRIDI
@@ -11,38 +17,68 @@ RADIO_ID,CALLSIGN,FIRST_NAME,LAST_NAME,CITY,STATE,COUNTRY,REMARKS
 1120006,BD12ALI,ALI,,"Langkat, Sumatera Utara",,Indonesia,BRIDI
 1120104,BD12ALX,Alexandra,,"Binjai, Sumatera Utara",,Indonesia,BRIDI
 1120147,BD12AON,JUSUF,SARTONO,Medan,,Indonesia,BRIDI
-1120143,BD12AST,MUHAMMAD,TAUFIK,"Pematangsiantar, Sumatera Utara",,Indonesia,BRIDI
+1120257,BD12APN,kiki,handoko,Sunggal,,Indonesia,BRIDI
+1120143,BD12AST,MUHAMMAD,TAUFIK,Pematangsiantar,,Indonesia,BRIDI
+1120009,BD12ASY,HENNY,,"Tanjung Pura, Langkat",,Indonesia,BRIDI
 1120068,BD12AVQ,"Ashwad,",ST,"Stabat, Langkat",,Indonesia,BRIDI
 1120019,BD12BCG,ZULKARNAIN,,Medan,,Indonesia,BRIDI
+1120178,BD12BHI,PILOT,MALAM,Medan,,Indonesia,BRIDI
+1120214,BD12BNK,PURNAMA,RIAN FAHLEVY,"Hinai, Langkat",,Indonesia,BRIDI
 1120108,BD12BNN,RADEN,WIJAYA,Medan,,Indonesia,BRIDI
 1120130,BD12BSJ,ANTON,MARPAUNG,Sumatera Utara,,Indonesia,BRIDI
 1120073,BD12BSP,SUPRIONO,,Medan,,Indonesia,BRIDI
 1120008,BD12DD,DEDEN,,"Sunggal, Deli Serdang",,Indonesia,BRIDI
+1120249,BD12FIS,FE,Agian,Kota Medan,,Indonesia,BRIDI
+1120225,BD12HFI,LIE,MING HO,Medan,,Indonesia,BRIDI
 1120042,BD12HMY,ZALDIE,,"Medan Petisah, Medan",,Indonesia,BRIDI
+1120233,BD12HS,HENDRO,SUSILO,Kabupaten Deli Serdang,,Indonesia,BRIDI
+1120280,BD12IJL,Eddy,susanto,Labuhanbatu,,Indonesia,BRIDI
 1022990,BD12INA,Neng,Rina,Medan,,Indonesia,BRIDI
 1120112,BD12JIN,Fajrin,Nur M,Deli Serdang,,Indonesia,BRIDI
-1120178,BD12JWW,Bergiat,Sinukaban,Medan,,Indonesia,BRIDI
+1120267,BD12JQP,SUPRIADI,,Langkat,,Indonesia,BRIDI
+1120243,BD12KVK,SURAPATI,,Medan,,Indonesia,BRIDI
 1120010,BD12MHN,MAHONI,,Langkat,,Indonesia,BRIDI
 1120056,BD12MWT,MISWANTO,,Deli Serdang,,Indonesia,BRIDI
+1120271,BD12NCL,Kelvin,chandra,Medan Kota,,Indonesia,BRIDI
 1120048,BD12NUR,UDIN,,"Medan, Sumatera Utara",,Indonesia,BRIDI
+1120273,BD12OHC,Selamat,Riadi,Deli Serdang,,Indonesia,BRIDI
+1120256,BD12OKM,JONI,EFRI LUBIS,Deli Serdang,,Indonesia,BRIDI
 1120088,BD12PBQ,Kuswandi,Arief,"Medan Barat, Medan",,Indonesia,BRIDI
+1120216,BD12PYL,wantek,angkasa,"Binjai, Langkat",,Indonesia,BRIDI
 1120195,BD12QCD,ASRUL,RAMBE,Medan,,Indonesia,BRIDI
 1120080,BD12RN,WAK,NANANG,Medan Helvetia,,Indonesia,BRIDI
+1120255,BD12TDD,YUNUS,,Deli Serdang,,Indonesia,BRIDI
+1120245,BD12TDV,CHRISTHINE,PANJAITAN,Mandailing Natal,,Indonesia,BRIDI
 1120152,BD12TIK,RINTO,SIMATUPANG,"Gebang, Langkat",,Indonesia,BRIDI
+1120272,BD12TVB,Stephanus,Priyowidodo,Deli Serdang,,Indonesia,BRIDI
+1120230,BD12XFB,IRFAN,,Medan,,Indonesia,BRIDI
+1120241,BD12XMM,Ryanto,S,Kota Medan,,Indonesia,BRIDI
 1120154,BD12XWZ,RAFLIS,SALAM,Kota Padangsidimpuan,,Indonesia,BRIDI
+1120120,BD12YCF,Goam,Sugoam,"Medan Timur, Medan",,Indonesia,BRIDI
 1120004,BD12ZK,ZULFAN,KELANA,Kota Medan,,Indonesia,BRIDI
 1120027,BD12ZPP,bravo,,Samosir,,Indonesia,BRIDI
+1130284,BD13HAK,SUHARDES,,Solok,,Indonesia,BRIDI
 1140190,BD14ADC,SUHARYONO,,"Tenayan Raya, Pekanbaru",,Indonesia,BRIDI
 1140028,BD14AKU,HERYANTO,,Pekanbaru,,Indonesia,BRIDI
+1140288,BD14AZQ,Zulqadri,,Pekanbaru,,Indonesia,BRIDI
 1140074,BD14BGJ,Rimanto,,Pekanbaru,,Indonesia,BRIDI
+1140261,BD14BLV,JOKO,LELONO DWI IMAM FATUKHORI,Pelalawan,,Indonesia,BRIDI
+1140235,BD14CEF,Roesman,,"Pelalawan, Riau",,Indonesia,BRIDI
 1140011,BD14DA,DENY,,"Pelalawan, Riau",,Indonesia,BRIDI
+1140142,BD14MSN,Muhtar,Sanusi,"Pelalawan, Riau",,Indonesia,BRIDI
 1140013,BD14NMM,JOHAN,,Pekanbaru,,Indonesia,BRIDI
 1140025,BD14RA,DITA,,Riau,,Indonesia,BRIDI
 1150099,BD15AFZ,Anang,Firmanto,Jambi,,Indonesia,BRIDI
+1150026,BD15DEF,DHEFFY,,Kota Jambi,,Indonesia,BRIDI
 1150054,BD15KIN,SOLIKIN,,Muaro Jambi,,Indonesia,BRIDI
 1160209,BD16IQZ,rusli,,Lubuk Linggau,,Indonesia,BRIDI
+1160052,BD16LTF,LUTFI,,Musi Banyuasin,,Indonesia,BRIDI
 1180089,BD18SOA,Bolang,,Metro,,Indonesia,BRIDI
 1180207,BD18TDQ,Bang,yon,Bandar Lampung,,Indonesia,BRIDI
+1180238,BD18TED,RIFQI,,Metro,,Indonesia,BRIDI
+1180282,BD18TXL,A,HIRAWAN,"Belalau, Lampung Barat",,Indonesia,BRIDI
+1210232,BD21CBS,Suhar,,Lingga,,Indonesia,BRIDI
+1210231,BD21QVD,aman,,Natuna,,Indonesia,BRIDI
 1310058,BD31ACN,JOHAN,,Tanjung Priok,,Indonesia,BRIDI
 1310101,BD31AVR,HARIS,,Jakarta Barat,,Indonesia,BRIDI
 1310029,BD31AWH,INDRA,,Jakarta Selatan,,Indonesia,BRIDI
@@ -52,47 +88,82 @@ RADIO_ID,CALLSIGN,FIRST_NAME,LAST_NAME,CITY,STATE,COUNTRY,REMARKS
 1310129,BD31BVW,Rudi,Hatman,Jakarta Timur,,Indonesia,BRIDI
 1310185,BD31CB,Iwan,Santoso,Jakarta Utara,,Indonesia,BRIDI
 1310076,BD31CZS,sambroFPV,,Jakarta Barat,,Indonesia,BRIDI
+1310278,BD31DON,Donny,H,Jakarta Selatan,,Indonesia,BRIDI
 1310094,BD31DRG,John,Gunawan,Jakarta Barat,,Indonesia,BRIDI
 1310059,BD31EKO,EKO,WKS,Jakarta Timur,,Indonesia,BRIDI
+1310236,BD31ERY,DERY,SASONGKO,Jakarta Timur,,Indonesia,BRIDI
 1310105,BD31MQS,John,Gunawan,Jakarta Barat,,Indonesia,BRIDI
+1310292,BD31OJU,MANSURI,,Jakarta Selatan,,Indonesia,BRIDI
 1310125,BD31OKE,EKO,,Jakarta Timur,,Indonesia,BRIDI
+1310082,BD31OKY,OKY,AWH,Jakarta Timur,,Indonesia,BRIDI
+1310237,BD31QVI,Dedi,Abdilah,Jakarta Selatan,,Indonesia,BRIDI
 1310127,BD31RAB,FEY,TUS,"Makasar, Jakarta Timur",,Indonesia,BRIDI
+1310053,BD31RED,ADI,,Jakarta Timur,,Indonesia,BRIDI
+1310993,BD31RR,RICKY,R TJANDRA,Jakarta Barat,,Indonesia,BRIDI
 1310012,BD31SFK,doblank,KUKUH,Jakarta Pusat,,Indonesia,BRIDI
 1310991,BD31SSZ,Sinshe,nJoz,Jakarta Timur,,Indonesia,BRIDI
 1310197,BD31TEH,SUNARYO,MADHADI,Jakarta Timur,,Indonesia,BRIDI
 1310045,BD31TNI,DIDIK,,Jakarta Selatan,,Indonesia,BRIDI
-1310993,BD31UHK,RICKY,R TJANDRA,Jakarta Barat,,Indonesia,BRIDI
+1310055,BD31TNS,TONI,,Jakarta Selatan,,Indonesia,BRIDI
+1310274,BD31TOB,TOBIAS,TAN,Jakarta Barat,,Indonesia,BRIDI
+1310117,BD31UMR,Ali,Umar,Jakarta Barat,,Indonesia,BRIDI
 1310081,BD31VKD,RANGGA/ZZZ,,Daerah Khusus Ibukota Jakarta,,Indonesia,BRIDI
+1310293,BD31WBH,TOTO,,Jakarta Selatan,,Indonesia,BRIDI
 1310201,BD31WNL,IWAN,SETIAWAN,Jakarta Utara,,Indonesia,BRIDI
-1310082,BD31XRG,OKY,AWH,Jakarta Timur,,Indonesia,BRIDI
+1310250,BD31XHL,HERY_VESPA,,Jakarta Barat,,Indonesia,BRIDI
 1310995,BD31XTJ,Abraham,noke,Jakarta Selatan,,Indonesia,BRIDI
+1310252,BD31ZPF,Noer,Fadillah,Jakarta Barat,,Indonesia,BRIDI
 1310144,BD31ZZR,H.Darwis,Cicilia,"Tanjung Priok, Jakarta Utara",,Indonesia,BRIDI
 1320003,BD32AFF,INDRA,ISWARA,Kota Bekasi,,Indonesia,BRIDI
-1320043,BD32ARI,ANWARI,,"Cirebon, Jawa Barat",,Indonesia,BRIDI
+1320043,BD32ARI,ARI,CHEPOT,"Cirebon, Jawa Barat",,Indonesia,BRIDI
+1320226,BD32AUN,Imam,suwanto,Subang,,Indonesia,BRIDI
+1320224,BD32BSF,ASEP,EFI,Bandung,,Indonesia,BRIDI
 1320198,BD32BZB,Undang,Solihin,Garut,,Indonesia,BRIDI
 1320034,BD32DR,RADDY,IRMAWAN,Kota Bandung,,Indonesia,BRIDI
 1320192,BD32FEQ,Budi,Cahyadi,"Bandung, Jawa Barat",,Indonesia,BRIDI
+1320279,BD32FHE,RIAN,WIBAWA,Bandung,,Indonesia,BRIDI
 1320111,BD32GJSP,PAMUNGKAS,,Bandung,,Indonesia,BRIDI
+1320228,BD32ILJ,FAJAR,FAUJI ZAELANY,Bandung,,Indonesia,BRIDI
 1320998,BD32IWN,Iwan,Hermawan,Bekasi,,Indonesia,BRIDI
 1320037,BD32IXM,DIAN,HERMAWAN,"Ciamis, Jawa Barat",,Indonesia,BRIDI
 1320022,BD32LLB,HADIYANTO,,Bekasi,,Indonesia,BRIDI
 1320146,BD32MBG,Mank,Haroen,Bogor,,Indonesia,BRIDI
+1320220,BD32OHH,Imam,,Indramayu,,Indonesia,BRIDI
+1320215,BD32PGX,Nanang,,Bekasi,,Indonesia,BRIDI
 1320040,BD32RZL,RIZAL,,Bandung Barat,,Indonesia,BRIDI
+1320219,BD32ULZ,Jojo,Suharja,Majalengka,,Indonesia,BRIDI
 1330085,BD33BHI,M,ATHA H A,Pekalongan Utara,,Indonesia,BRIDI
+1330291,BD33DHG,Abednego,Satriyo Wibowo,Kendal,,Indonesia,BRIDI
+1330265,BD33DIM,ROBBY,AGUNG WIJAYA,Semarang,,Indonesia,BRIDI
 1330078,BD33GON,KRISNO,,Banjarnegara,,Indonesia,BRIDI
+1330290,BD33GUU,AGUS,CAHYONO,"Grobogan, Jawa Tengah",,Indonesia,BRIDI
 1330113,BD33JNL,Budi,Santosa,Blora,,Indonesia,BRIDI
+1330223,BD33MGV,Anto,Orbit,Banyumas,,Indonesia,BRIDI
+1330222,BD33NXP,Santoso,,"Sawit, Boyolali",,Indonesia,BRIDI
 1330002,BD33PS,PARSONO,,Pekalongan,,Indonesia,BRIDI
+1330287,BD33QSN,EL,CAVALERA,Kota Semarang,,Indonesia,BRIDI
+1330294,BD33SCL,den_andhez,,"Magelang, Jawa Tengah",,Indonesia,BRIDI
+1330248,BD33SMG,Muhammad,Kurniawan,Jawa Tengah,,Indonesia,BRIDI
 1330206,BD33YMQ,INDRADI,,Karanganyar,,Indonesia,BRIDI
 1330175,BD33YWS,Cahyono,Dwikartiputra,"Borobudur, Magelang",,Indonesia,BRIDI
 1340041,BD34BAN,BAMBANG,,Sleman,,Indonesia,BRIDI
 1340098,BD34BRJ,Anang,Hidayat,Daerah Istimewa Yogyakarta,,Indonesia,BRIDI
+1340289,BD34OEM,Anton,Fatahillah,Sleman,,Indonesia,BRIDI
+1340211,BD34OFG,Restu,Dwi Handoyo,"Gunungkidul, Daerah Istimewa Yogyakarta",,Indonesia,BRIDI
+1340266,BD34PJT,RIVEN,,Daerah Istimewa Yogyakarta,,Indonesia,BRIDI
 1340071,BD34QRT,Anthoni,Cahyo ns,Bantul,,Indonesia,BRIDI
+1340221,BD34SHB,Kharisma,,Bantul,,Indonesia,BRIDI
 1340203,BD34WAQ,Hasantosa,,Bantul,,Indonesia,BRIDI
+1340281,BD34WON,Beny,eka,Bantul,,Indonesia,BRIDI
+1340251,BD34YDP,Yoseph,Eko Martono,Yogyakarta,,Indonesia,BRIDI
+1340212,BD34ZXR,Andra,,Gunungkidul,,Indonesia,BRIDI
 1350202,BD35AVG,Panca,,"Malang, Jawa Timur",,Indonesia,BRIDI
 1350093,BD35BIX,MOHAMMAD,"HARI YAMIN, SH",Bangkalan,,Indonesia,BRIDI
 1350110,BD35BWI,Anang,Nugroho,Banyuwangi,,Indonesia,BRIDI
+1350253,BD35DRY,ERWAN,YULIANTO,Magetan,,Indonesia,BRIDI
 1350083,BD35EFO,Satriya,adi,Kota Surabaya,,Indonesia,BRIDI
 1350210,BD35EPJ,Paijo,Sampang,Sampang,,Indonesia,BRIDI
+1350258,BD35GAQ,Nama,,Bojonegoro,,Indonesia,BRIDI
 1350018,BD35IIK,SUWITO,,"Malang, Jawa Timur",,Indonesia,BRIDI
 1350065,BD35IRW,IRWAN,,Surabaya,,Indonesia,BRIDI
 1350007,BD35JO,SARJONO,,"Surabaya, Jawa Timur",,Indonesia,BRIDI
@@ -104,17 +175,22 @@ RADIO_ID,CALLSIGN,FIRST_NAME,LAST_NAME,CITY,STATE,COUNTRY,REMARKS
 1350168,BD35RDS,IMAM,MAHMUDI,Pasuruan,,Indonesia,BRIDI
 1350051,BD35SFS,SUBHAN,FS,Bangkalan,,Indonesia,BRIDI
 1350169,BD35SFX,CAREZZA,ARDHY SETIAJI,"Waru, Sidoarjo",,Indonesia,BRIDI
+1350277,BD35UKI,UCHKY,ADI SAPUTRA,"Surabaya, Jawa Timur",,Indonesia,BRIDI
+1350259,BD35VJS,EKO,NOPI YANTO QOWI,"Bangkalan, Jawa Timur",,Indonesia,BRIDI
 1350077,BD35VRN,RIJQI,SADAM FAUZI,"Blitar, Jawa Timur",,Indonesia,BRIDI
 1350017,BD35YKB,YAKOB,,Surabaya,,Indonesia,BRIDI
-1350205,BD35YOW,Teguh,Sarwo Aji,"Pasuruan, Jawa Timur",,Indonesia,BRIDI
+1350205,BD35YOW,Teguh,Sarwo Aji,Purwosari,,Indonesia,BRIDI
 1350182,BD35YYD,itmamul,wafa,Surabaya,,Indonesia,BRIDI
 1360070,BD36DWJ,JOKO,SUSANTO,"Tangerang, Banten",,Indonesia,BRIDI
+1360242,BD36EYD,MasTenK,,Tangerang,,Indonesia,BRIDI
 1360038,BD36HAN,I,HANAFI,Kota Serang,,Indonesia,BRIDI
+1360286,BD36KEL,Gracia,Adang,"Kelapa Dua, Tangerang",,Indonesia,BRIDI
 1360196,BD36ORD,Muhammad,gunawan,"Ciputat Timur, Tangerang Selatan",,Indonesia,BRIDI
-1360200,BD36OWL,PRALINTAS,HB ADANG,Tangerang,,Indonesia,BRIDI
+1360200,BD36OWL,PRALINTAS,HB ADANG,"Kelapa Dua, Tangerang",,Indonesia,BRIDI
+1360244,BD36UPE,Ariya,Pannadhitthana Candra,Kota Tangerang,,Indonesia,BRIDI
 1510064,BD51BA,BLI,WAYAN,"Denpasar, Bali",,Indonesia,BRIDI
 1510119,BD51BGA,AGUS,SUDIADNYANA,Buleleng,,Indonesia,BRIDI
-1510187,BD51BOO,RAKA,,Tabanan,,Indonesia,BRIDI
+1510187,BD51BOO,RAKA,,Bali,,Indonesia,BRIDI
 1510997,BD51BRO,AMIRUDIN,,Bali,,Indonesia,BRIDI
 1510107,BD51DENY,Denny,sutio,"Denpasar, Bali",,Indonesia,BRIDI
 1510069,BD51HTY,YUDHA,,Buleleng,,Indonesia,BRIDI
@@ -135,7 +211,6 @@ RADIO_ID,CALLSIGN,FIRST_NAME,LAST_NAME,CITY,STATE,COUNTRY,REMARKS
 1022145,BD62CII,Betantyo,Wisnu Hernawan,Bangakalan,,Indonesia,BRIDI
 1022131,BD62CLC,edi,triyanto,Banten,,Indonesia,BRIDI
 1022032,BD62DDF,TYO,,Jakarta Timur,,Indonesia,BRIDI
-1022026,BD62DEF,DHEFFY,,Jambi,,Indonesia,BRIDI
 1022140,BD62DOA,usman,skm,Aceh Timur,,Indonesia,BRIDI
 1022138,BD62DOM,Anthoni,salam,Aceh timur,,Indonesia,BRIDI
 1022109,BD62DWY,Dwy,Sishadi,Banjarmasin,,Indonesia,BRIDI
@@ -157,36 +232,33 @@ RADIO_ID,CALLSIGN,FIRST_NAME,LAST_NAME,CITY,STATE,COUNTRY,REMARKS
 1022177,BD62IRZ,Andre,Binsar,Jakarta,,Indonesia,BRIDI
 1022005,BD62JDM,JAMALUDDIN,,"Tanjung Jabung, Jambi",,Indonesia,BRIDI
 1022162,BD62JKW,Muhammad,Mirza,Medan,,Indonesia,BRIDI
+1620264,BD62JON,JONISON,,"Gunung Mas, Kalimantan Tengah",,Indonesia,BRIDI
 1022115,BD62JXA,Agus,Supangkat,Jakarta Barat,,Indonesia,BRIDI
 1022024,BD62KA,KUSWANDI,,Medan,,Indonesia,BRIDI
 1022095,BD62KLT,Putu,Anggaradana,Denpasar Bali,,Indonesia,BRIDI
 1022183,BD62LNA,AFRIZAL,,ACEH TIMUR,,Indonesia,BRIDI
 1022149,BD62LNP,samsu,bahri,kab bekasi,,Indonesia,BRIDI
 1022116,BD62LPX,Rony,Robianto,Jakarta barat,,Indonesia,BRIDI
-1022052,BD62LTF,LUTFI,,"Musi Banyuasin, Sumatera Selatan",,Indonesia,BRIDI
 1022163,BD62LYI,I,PUTU ANDRE WIDIANA PUTRA,KAB. KARANGASEM,,Indonesia,BRIDI
 1022106,BD62MAL,Muhammad,Amirudin Lutfi,Musi Banyuasin,,Indonesia,BRIDI
 1022194,BD62MAO,Rachmadi,,Bangkalan,,Indonesia,BRIDI
 1022161,BD62MPZ,SURYANTO,,YOGYAKARTA,,Indonesia,BRIDI
 1022114,BD62MRQ,Muamar,Qadafi,Batanghari,,Indonesia,BRIDI
-1022142,BD62MSN,muhtar,sanusi,Pangkalan Ketinci,,Indonesia,BRIDI
 1022132,BD62MTH,Ade,saeful bahri,Garut,,Indonesia,BRIDI
 1022181,BD62NLI,EKO,WKS,JAKARTA,,Indonesia,BRIDI
 1022039,BD62NPC,SUTAN,PL,,,Indonesia,BRIDI
 1022165,BD62OEF,Agus,supriyono,Banyuwangi,,Indonesia,BRIDI
 1022184,BD62OYY,Jeki,,Bekasi,,Indonesia,BRIDI
 1022153,BD62OYZ,HARIYAMIN,,Bangkalan - Madura,,Indonesia,BRIDI
+1620285,BD62PKY,ADITYA,NUGRAHA,Palangkaraya,,Indonesia,BRIDI
 1022176,BD62QLW,Agus,Syah,Langkat,,Indonesia,BRIDI
 1022155,BD62QPE,INDRA,,PADANGSIDIMPUAN,,Indonesia,BRIDI
 1022124,BD62RAC,Haroen,Wahid,Bogor Barat,,Indonesia,BRIDI
-1022053,BD62RED,ADI,,Jakarta,,Indonesia,BRIDI
 1022189,BD62RQR,H,Sabri yahya,Bontang kaltim,,Indonesia,BRIDI
 1022118,BD62RTO,JULI,RIANTO,Kabupaten Aceh Timur,,Indonesia,BRIDI
 1022135,BD62SJU,Ade,Sumarna,Jakarta 13520,,Indonesia,BRIDI
 1022066,BD62THE,ARIE,NUGROHO,Kota Tangerang Selatan,,Indonesia,BRIDI
-1022055,BD62TNS,TONI,,Mampang,,Indonesia,BRIDI
 1022097,BD62TRK,M.,Saleh,"Tarakan, Kaltara",,Indonesia,BRIDI
-1022117,BD62UMR,Ali,Umar,Cengkareng Jakarta Barat,,Indonesia,BRIDI
 1022179,BD62UNM,NURDIN,,Medan,,Indonesia,BRIDI
 1022191,BD62UTI,FAISAL,,ACEH PEUREULAK,,Indonesia,BRIDI
 1022156,BD62VII,RAINDY,PRIMA,YOGYAKARTA,,Indonesia,BRIDI
@@ -194,23 +266,40 @@ RADIO_ID,CALLSIGN,FIRST_NAME,LAST_NAME,CITY,STATE,COUNTRY,REMARKS
 1022170,BD62WEI,Hendro,HDK,Surabaya,,Indonesia,BRIDI
 1022036,BD62WHY,WAHYU,,"Muaro Jambi, Jambi",,Indonesia,BRIDI
 1022159,BD62XBG,Heru,Gunawan,"Sleman, jogjakarta",,Indonesia,BRIDI
-1022120,BD62YCF,Goam,Sugoam,Medan,,Indonesia,BRIDI
 1022128,BD62YON,Yoni,Rusdiana,Kab. Tangerang,,Indonesia,BRIDI
 1022020,BD62YUS,YUSTINUS,WARUWU,"Sibolga, Sumut",,Indonesia,BRIDI
 1022151,BD62ZIS,GEDE,,Lampung,,Indonesia,BRIDI
 1650075,BD65ABC,MUHAMMAD,SALEH,"Tarakan, Kalimantan Utara",,Indonesia,BRIDI
+1650218,BD65BNH,MUSLIM,,Tarakan,,Indonesia,BRIDI
 1650067,BD65DEH,TAKIL,EFFENDY,Tarakan,,Indonesia,BRIDI
 1650072,BD65IFW,M,. MUNAJAT,Tarakan,,Indonesia,BRIDI
 1650016,BD65NIR,NIRWAN,,Tarakan,,Indonesia,BRIDI
 1650050,BD65SLH,M.SALEH,,"Tarakan, Kalimantan Utara",,Indonesia,BRIDI
 1650188,BD65WCU,BAMBANG,BUDI P,"Tarakan, Kalimantan Utara",,Indonesia,BRIDI
+1650239,BD65ZFZ,MUHTAR,,Tarakan,,Indonesia,BRIDI
+1710254,BD71ENK,SEMUEL,J. W. SETLIGT,"Amurang, Minahasa Selatan",,Indonesia,BRIDI
+1710269,BD71IJO,inyo,sukendra,Minahasa Utara,,Indonesia,BRIDI
+1710295,BD71KZL,DICKY,ARIUS TUMBOL,Manado,,Indonesia,BRIDI
+1710240,BD71LWI,Bambang,pujiono,Minahasa Selatan,,Indonesia,BRIDI
+1710262,BD71TEK,Tommi,Sukadi,"Manado, Sulawesi Utara",,Indonesia,BRIDI
+1710234,BD71XIK,Frangky,Aloa,Manado,,Indonesia,BRIDI
+1710283,BD71YFR,Ricky,,Manado,,Indonesia,BRIDI
+1710246,BD71YJP,JANTJE,MAXI ALEXANDER ELIA KALIGIS,Manado,,Indonesia,BRIDI
+1730276,BD73ATS,"SUHERMAN,",S.T,"Soppeng, Sulawesi Selatan",,Indonesia,BRIDI
 1730057,BD73BOT,IMAM,,Makassar,,Indonesia,BRIDI
+1730227,BD73CLB,Arifin,"Tiro, S.Pd.",Makassar,,Indonesia,BRIDI
+1730247,BD73DQ,AMRULLAH,HAMID,"Parepare, Sulawesi Selatan",,Indonesia,BRIDI
+1730263,BD73DQP,CHERYL,TAJUDDIN,Parepare,,Indonesia,BRIDI
+1730229,BD73UKW,SURYA,YANTI,Makassar,,Indonesia,BRIDI
 1730996,BD73XVU,Muhammad,Syamsul Gafur,Kota Makassar,,Indonesia,BRIDI
 1750208,BD75CWH,Arief,,Bone Bolango,,Indonesia,BRIDI
+1810275,BD81SWJ,Daniel,Anthoni Sihasale,Ambon,,Indonesia,BRIDI
 1920033,BD92BCC,JHONAL,,Papua Barat,,Indonesia,BRIDI
 1960021,BD96ACX,TRI,BUDI,"Sorong Utara, Sorong",,Indonesia,BRIDI
+1960217,BD96KZF,SABAR,IRIANDO EBENEZER,Kota Sorong,,Indonesia,BRIDI
 1960035,BD96RRR,KABUL,,"Sorong, Papua Barat Daya",,Indonesia,BRIDI
 1960079,BD96WXK,Atok,Prasetto,Sorong,,Indonesia,BRIDI
 1022988,DMRKITA,Jembatan,TG 510 dmrkita,DMR amatir,,Indonesia,BRIDI
-1022000,DMRLINK,LINK,,,,Indonesia,BRIDI
+1022000,DMRLINK,LINK,,Langkat,,Indonesia,BRIDI
 2120001,JZ02EAB,ALI,AKBAR,LANGKAT,,Indonesia,BRIDI
+1350270,JZ13LINK,RAPI,BANGKALAN,"Bangkalan, Jawa Timur",,Indonesia,BRIDI
